@@ -1,0 +1,8 @@
+{
+  "appId": "com.tuestudio.eteria",
+  "appName": "ÉTERIA",
+  "webDir": "dist",
+  "backgroundColor": "#14121c",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
