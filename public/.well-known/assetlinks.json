@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.nimble_kheer_2045e8.twa",
+        "sha256_cert_fingerprints": ["84:9F:88:52:A6:0A:7A:C5:61:19:80:A6:21:19:9C:1F:A8:46:E6:01:21:E9:07:F0:3B:D8:A6:F8:FA:DD:41:31"]
+      }
+    }]
